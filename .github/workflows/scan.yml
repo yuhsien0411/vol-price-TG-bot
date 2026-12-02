@@ -2,9 +2,9 @@ name: Bitget 1h 異常掃描
 
 on:
   schedule:
-    # 每小時第 3 分鐘（UTC，台灣時間一樣是每小時第 3 分鐘）。
+    # 每小時第 7 分鐘（UTC，台灣時間一樣是每小時第 7 分鐘）。
     # 避開整點的排程尖峰；GitHub 排程常會延遲幾分鐘，只要在同一小時內執行都能抓到上一根已收盤的 K。
-    - cron: "3 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch: # 允許在 Actions 頁面手動執行
 
 concurrency:

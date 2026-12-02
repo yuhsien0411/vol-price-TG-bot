@@ -4,7 +4,7 @@
 
 可以用兩種方式執行：
 
-- **GitHub Actions（免費、不用主機）**：每小時第 3 分鐘自動掃描一次。
+- **GitHub Actions（免費、不用主機）**：每小時第 7 分鐘左右自動掃描一次（GitHub 排程常延遲幾分鐘）。
 - **本機或開發板常駐**：每小時整點（Asia/Taipei）掃描。
 
 > 為什麼不是 Bybit：GitHub Actions 的機器在美國，Bybit 與幣安都會擋美國 IP（403／451），Bitget 不會。
@@ -60,6 +60,7 @@ COAIUSDT  ▼13.8%  0.2317→0.1998  24h +17.0%
 注意事項：
 
 - GitHub 的排程常延遲幾分鐘，偶爾會漏跑一次。
+- 推上去後，如果 Actions 頁面一直沒有出現 `schedule` 觸發的執行紀錄，代表排程沒登記成功：到 Actions → 這個 workflow → 右上「⋯」→ Disable workflow 再 Enable，或修改 cron 時間重新推一次。
 - 公開 repo 連續 60 天沒有 commit，排程會被自動停用，到 Actions 頁面重新啟用即可。
 - 排程失敗時，GitHub 會寄信給最後修改這個 workflow 的帳號。
 
