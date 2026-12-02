@@ -4,7 +4,7 @@
 
 可以用兩種方式執行：
 
-- **GitHub Actions（免費、不用主機）**：每小時第 7 分鐘左右自動掃描一次（GitHub 排程常延遲幾分鐘）。
+- **GitHub Actions（免費、不用主機）**：每小時第 2 分鐘左右自動掃描一次（GitHub 排程常延遲幾分鐘）。
 - **本機或開發板常駐**：每小時整點（Asia/Taipei）掃描。
 
 > 為什麼不是 Bybit：GitHub Actions 的機器在美國，Bybit 與幣安都會擋美國 IP（403／451），Bitget 不會。
